@@ -1,0 +1,111 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Premium Whey Isolate 5 lbs",
+      "category": "Supplement",
+      "brand": "NutriMax",
+      "goal": "muscle",
+      "price": 185000,
+      "rating": 4.9,
+      "reviews": 256,
+      "stock": 42,
+      "badge": "Best seller",
+      "image": "https://images.unsplash.com/photo-1593095948071-474c5cc2989d?auto=format&fit=crop&w=900&q=80",
+      "specs": ["Protein: 27g per serving", "Carbs: 2g", "Flavor: Chocolate", "Servings: 67"],
+      "review": "Clean taste, mixes quickly, and works well for post-workout recovery."
+    },
+    {
+      "id": 2,
+      "name": "Adjustable Dumbbells 24kg Pair",
+      "category": "Equipment",
+      "brand": "IronFit",
+      "goal": "strength",
+      "price": 350000,
+      "rating": 4.8,
+      "reviews": 128,
+      "stock": 18,
+      "badge": "Hot",
+      "image": "https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?auto=format&fit=crop&w=900&q=80",
+      "specs": ["Weight range: 2.5-24kg", "Grip: knurled steel", "Use: home gym", "Warranty: 1 year"],
+      "review": "Compact for apartments and stable enough for heavy strength sessions."
+    },
+    {
+      "id": 3,
+      "name": "Olympic Barbell 20kg",
+      "category": "Equipment",
+      "brand": "ForgeLab",
+      "goal": "strength",
+      "price": 280000,
+      "rating": 5,
+      "reviews": 192,
+      "stock": 11,
+      "badge": "Sale",
+      "image": "https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=900&q=80",
+      "specs": ["Weight: 20kg", "Sleeve: 50mm Olympic", "Load capacity: 680kg", "Finish: black zinc"],
+      "review": "Great spin, strong sleeves, and reliable for squats, presses, and deadlifts."
+    },
+    {
+      "id": 4,
+      "name": "Pre-Workout High Focus",
+      "category": "Supplement",
+      "brand": "PeakFuel",
+      "goal": "conditioning",
+      "price": 95000,
+      "rating": 4.7,
+      "reviews": 64,
+      "stock": 36,
+      "badge": "New",
+      "image": "https://images.unsplash.com/photo-1622484212850-eb596d769edc?auto=format&fit=crop&w=900&q=80",
+      "specs": ["Caffeine: 180mg", "Beta-alanine: 2g", "Flavor: mango", "Servings: 30"],
+      "review": "Strong focus without a heavy crash. Best for evening training only if caffeine is fine for you."
+    },
+    {
+      "id": 5,
+      "name": "Men Compression Training T-Shirt",
+      "category": "Outfit",
+      "brand": "PulseWear",
+      "goal": "male",
+      "price": 25000,
+      "rating": 4.4,
+      "reviews": 87,
+      "stock": 80,
+      "badge": "Lightweight",
+      "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
+      "specs": ["Gender: Male", "Sizes: S to XXL", "Fabric: 88% polyester", "Fit: compression"],
+      "review": "Breathable fabric and accurate sizing for regular gym sessions."
+    },
+    {
+      "id": 6,
+      "name": "Recovery Amino EAA",
+      "category": "Supplement",
+      "brand": "NutriMax",
+      "goal": "recovery",
+      "price": 72000,
+      "rating": 4.6,
+      "reviews": 73,
+      "stock": 54,
+      "badge": "Recovery",
+      "image": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=900&q=80",
+      "specs": ["EAAs: 8g", "Sugar: 0g", "Flavor: lychee", "Servings: 40"],
+      "review": "Easy to drink during workouts and useful for long training days."
+    }
+  ],
+  "orders": [
+    {
+      "id": "IP-1057",
+      "customer": {"name": "Aung Kyaw", "phone": "+95 9 123456789", "address": "Sanchaung, Yangon"},
+      "items": [{"id": 1, "qty": 1}],
+      "payment": "KPay",
+      "total": 185000,
+      "status": "Paid",
+      "createdAt": "2026-06-16 10:30:00"
+    }
+  ],
+  "analytics": {
+    "totalSales": 18400000,
+    "ordersToday": 42,
+    "lowStock": 7,
+    "topProduct": "Whey Isolate"
+  }
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="IRONPULSE Myanmar gym ecommerce store for outfits, equipment, gym machines, supplements, and accessories.">
+    <title>IRONPULSE | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="IRONPULSE Home">
+                <span class="brand-mark">IP</span>
+                IRON<span>PULSE</span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="wishlist.html" class="nav-link">Favourite</a>
+                <a href="checkout.html" class="nav-link">Checkout</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-button" id="openSearch" aria-label="Go to search"><i
+                        class="fa-solid fa-magnifying-glass"></i></button>
+                <a class="icon-button" href="wishlist.html" aria-label="Wishlist"><i
+                        class="fa-regular fa-heart"></i><span class="badge" id="wishlistCount">0</span></a>
+                <a class="icon-button" href="cart.html" aria-label="Cart"><i
+                        class="fa-solid fa-basket-shopping"></i><span class="badge" id="cartCount">0</span></a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><i
+                        class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home">
+            <div class="hero-media">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1800&q=80"
+                    alt="Athlete training with gym equipment" fetchpriority="high">
+            </div>
+            <div class="hero-motion" aria-hidden="true">
+                <div class="motion-track">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <div class="container hero-content">
+                <p class="eyebrow">Myanmar Fitness Ecommerce</p>
+                <h1>IRONPULSE</h1>
+                <p class="hero-copy">Premium gym shop for outfits, training equipment, gym machines, supplements, and
+                    everyday accessories — built for Myanmar athletes.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="shop.html">Shop Products</a>
+                    <a class="button secondary" href="#collections">View Collections</a>
+                </div>
+                <div class="hero-stats" aria-label="Store highlights">
+                    <span><strong>180+</strong> Products</span>
+                    <span><strong>4.8/5</strong> Reviews</span>
+                    <span><strong>24h</strong> Yangon Dispatch</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo-band reveal" id="collections">
+            <div class="container promo-grid">
+                <article class="promo-card promo-main">
+                    <span>June Strength Sale</span>
+                    <h2>Up to 25% off racks, machines, and whey stacks</h2>
+                    <a href="shop.html">Browse deals <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <article class="promo-card">
+                    <i class="fa-solid fa-gears"></i>
+                    <h3>Gym Machines</h3>
+                    <p>Commercial-grade machines for strength, cardio, and full-body isolation training.</p>
+                    <a href="shop.html">Shop machines <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+                <article class="promo-card">
+                    <i class="fa-solid fa-robot"></i>
+                    <h3>FitBot AI Assistant</h3>
+                    <p>Get product picks, workout rewards, PT booking help, and live crowd guidance.</p>
+                    <a href="#" data-fitbot-open="advisor">Ask FitBot <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="section home-collections reveal" aria-label="Featured collections">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Shop Faster</p>
+                    <h2>Built around real gym shopping</h2>
+                    <p>Quick paths for the things athletes usually compare first: machines, gear, outfits, fuel, and
+                        daily carry.</p>
+                </div>
+                <div class="collection-grid">
+                    <a class="collection-card machines" href="shop.html">
+                        <span><i class="fa-solid fa-gears"></i> Gym Machines</span>
+                        <strong>Treadmills, leg press, cable crossover, and 20+ commercial machines.</strong>
+                    </a>
+                    <a class="collection-card equipment" href="shop.html">
+                        <span><i class="fa-solid fa-dumbbell"></i> Equipment</span>
+                        <strong>Bars, benches, racks, and home gym essentials.</strong>
+                    </a>
+                    <a class="collection-card outfits" href="shop.html">
+                        <span><i class="fa-solid fa-shirt"></i> Outfits</span>
+                        <strong>Male and female training sets ready for heavy days.</strong>
+                    </a>
+                    <a class="collection-card supplement" href="shop.html">
+                        <span><i class="fa-solid fa-jar"></i> Supplements</span>
+                        <strong>Protein, creatine, recovery, and performance stacks.</strong>
+                    </a>
+                    <a class="collection-card accessory" href="shop.html">
+                        <span><i class="fa-solid fa-grip"></i> Accessories</span>
+                        <strong>Gloves, straps, shakers, and everyday gym tools.</strong>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section detail-preview reveal">
+            <div class="container detail-grid">
+                <div class="detail-image">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=80"
+                        alt="Gym machines and training equipment">
+                </div>
+                <div class="detail-copy">
+                    <p class="eyebrow">New: Gym Machines</p>
+                    <h2>26 commercial machines — now in the catalog</h2>
+                    <p>From treadmills and leg press to cable crossovers and Smith machines — browse the full selection
+                        with real images, specs, and pricing.</p>
+                    <div class="spec-list">
+                        <span>Cardio: treadmill, spin bike, rowing, elliptical</span>
+                        <span>Leg: leg press, hack squat, extension, curl</span>
+                        <span>Upper: chest press, lat pulldown, cable row</span>
+                        <span>Full body: Smith machine, cable crossover</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a class="brand" href="index.html">IRON<span>PULSE</span></a>
+                <p>Premium gym ecommerce experience for Myanmar athletes.</p>
+            </div>
+            <div>
+                <h3>Categories</h3><a href="shop.html">Gym Machine</a><a href="shop.html">Equipment</a><a
+                    href="shop.html">Outfit</a><a href="shop.html">Supplement</a><a href="shop.html">Accessory</a>
+            </div>
+            <div>
+                <h3>Shop Tools</h3><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a><a
+                    href="wishlist.html">Wishlist</a><a href="shop.html">Filters</a>
+            </div>
+            <div>
+                <h3>Store</h3>
+                <p>Static storefront with local browser cart and wishlist.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

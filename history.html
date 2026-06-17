@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View your IRONPULSE order history.">
+    <title>IRONPULSE | Order History</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="IRONPULSE Home">
+                <span class="brand-mark">IP</span>
+                IRON<span>PULSE</span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="wishlist.html" class="nav-link">Favourite</a>
+                <a href="checkout.html" class="nav-link">Checkout</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-button" id="openSearch" aria-label="Go to search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <a class="icon-button" href="wishlist.html" aria-label="Wishlist"><i class="fa-regular fa-heart"></i><span class="badge" id="wishlistCount">0</span></a>
+                <a class="icon-button" href="cart.html" aria-label="Cart"><i class="fa-solid fa-basket-shopping"></i><span class="badge" id="cartCount">0</span></a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section utility-page">
+            <div class="container">
+                <div class="section-heading align-left">
+                    <p class="eyebrow">History</p>
+                    <h2>Order history</h2>
+                    <p>Your placed orders are saved locally in this browser.</p>
+                </div>
+
+                <div class="utility-grid single">
+                    <section class="checkout-card" aria-label="Order history">
+                        <div class="panel-title">
+                            <div>
+                                <p class="eyebrow">Orders</p>
+                                <h3>Saved orders</h3>
+                            </div>
+                        </div>
+                        <div class="cart-list history-list" id="historyList"></div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a class="brand" href="index.html">IRON<span>PULSE</span></a><p>Premium gym ecommerce experience for Myanmar athletes.</p></div>
+            <div><h3>Categories</h3><a href="shop.html">Equipment</a><a href="shop.html">Outfit</a><a href="shop.html">Supplement</a><a href="shop.html">Accessory</a></div>
+            <div><h3>Shop Tools</h3><a href="cart.html">Cart</a><a href="checkout.html">Checkout</a><a href="wishlist.html">Wishlist</a><a href="shop.html">Filters</a></div>
+            <div><h3>Store</h3><p>Static storefront with local browser cart, wishlist, and order history.</p></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

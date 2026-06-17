@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRONPULSE | Admin</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="IRONPULSE Home"><span class="brand-mark">IP</span>IRON<span>PULSE</span></a>
+            <nav class="nav-menu" aria-label="Primary navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="checkout.html" class="nav-link">Checkout</a>
+                <a href="admin.html" class="nav-link active">Admin</a>
+            </nav>
+            <button class="icon-button" id="adminLogout" aria-label="Logout"><i class="fa-solid fa-right-from-bracket"></i></button>
+        </div>
+    </header>
+
+    <main class="section utility-page">
+        <div class="container">
+            <div class="section-heading align-left">
+                <p class="eyebrow">Admin</p>
+                <h2>Store dashboard</h2>
+                <p>Add products and monitor backend orders.</p>
+            </div>
+            <div class="account-grid">
+                <form class="account-card account-form" id="adminProductForm">
+                    <h2>Product editor</h2>
+                    <input name="id" type="hidden">
+                    <label>Name<input name="name" type="text" required></label>
+                    <label>Category<input name="category" type="text" required placeholder="Supplement"></label>
+                    <label>Brand<input name="brand" type="text"></label>
+                    <label>Goal<input name="goal" type="text" placeholder="strength"></label>
+                    <label>Price<input name="price" type="number" min="0" required></label>
+                    <label>Stock<input name="stock" type="number" min="0" value="0"></label>
+                    <label>Image URL/path<input name="image" type="text"></label>
+                    <label>Badge<input name="badge" type="text"></label>
+                    <label>Description<input name="description" type="text"></label>
+                    <button class="button primary full" id="adminProductSubmit" type="submit">Add Product</button>
+                    <button class="button ghost full" id="adminProductReset" type="button" hidden>Cancel Edit</button>
+                </form>
+                <section class="account-card account-panel">
+                    <h2>Recent orders</h2>
+                    <div class="account-list" id="adminOrders"></div>
+                </section>
+                <section class="account-card account-panel account-wide">
+                    <h2>Backend products</h2>
+                    <div class="account-list" id="adminProducts"></div>
+                </section>
+            </div>
+            <p class="form-note" id="adminMessage"></p>
+        </div>
+    </main>
+    <script src="api-client.js"></script>
+</body>
+</html>

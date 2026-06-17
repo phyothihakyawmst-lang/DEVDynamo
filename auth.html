@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRONPULSE | Account</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="auth">
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="IRONPULSE Home"><span class="brand-mark">IP</span>IRON<span>PULSE</span></a>
+            <nav class="nav-menu" aria-label="Primary navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="wishlist.html" class="nav-link">Favourite</a>
+                <a href="checkout.html" class="nav-link">Checkout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section utility-page">
+        <div class="container">
+            <div class="section-heading align-left">
+                <p class="eyebrow">Account</p>
+                <h2>Login or register</h2>
+                <p>Use the backend API account system for profile, orders, admin, cart, and wishlist sync.</p>
+            </div>
+            <div class="account-grid">
+                <form class="account-card account-form" id="loginForm">
+                    <h2>Login</h2>
+                    <label>Email<input name="email" type="email" required placeholder="admin@ironpulse.test"></label>
+                    <label>Password<input name="password" type="password" required placeholder="admin123"></label>
+                    <button class="button primary full" type="submit">Login</button>
+                </form>
+                <form class="account-card account-form" id="registerForm">
+                    <h2>Register</h2>
+                    <label>Name<input name="name" type="text" required placeholder="Aung Kyaw"></label>
+                    <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+                    <label>Phone<input name="phone" type="tel" placeholder="+95 9 123456789"></label>
+                    <label>Password<input name="password" type="password" required minlength="6"></label>
+                    <button class="button secondary full" type="submit">Create Account</button>
+                </form>
+            </div>
+            <p class="form-note" id="authMessage"></p>
+        </div>
+    </main>
+    <script src="api-client.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRONPULSE | Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="profile">
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="index.html" aria-label="IRONPULSE Home"><span class="brand-mark">IP</span>IRON<span>PULSE</span></a>
+            <nav class="nav-menu" aria-label="Primary navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="wishlist.html" class="nav-link">Favourite</a>
+                <a href="checkout.html" class="nav-link">Checkout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section utility-page">
+        <div class="container">
+            <div class="section-heading align-left">
+                <p class="eyebrow">Profile</p>
+                <h2>Your account</h2>
+                <p id="profileUser">Loading profile...</p>
+            </div>
+            <div class="account-grid">
+                <form class="account-card account-form" id="profileForm">
+                    <h2>Profile details</h2>
+                    <label>Name<input name="name" type="text" required></label>
+                    <label>Phone<input name="phone" type="tel"></label>
+                    <button class="button primary full" type="submit">Save Profile</button>
+                    <button class="button ghost full" id="logoutButton" type="button">Logout</button>
+                </form>
+                <section class="account-card account-panel">
+                    <h2>Backend orders</h2>
+                    <div class="account-list" id="profileOrders"></div>
+                </section>
+                <form class="account-card account-form" id="addressForm">
+                    <h2>Delivery address</h2>
+                    <label>Label<input name="label" type="text" value="Home"></label>
+                    <label>Recipient<input name="recipientName" type="text" required></label>
+                    <label>Phone<input name="phone" type="tel" required></label>
+                    <label>Address<input name="address" type="text" required></label>
+                    <label>Map URL<input name="mapUrl" type="url" placeholder="Google Maps link"></label>
+                    <label class="check-label"><input name="isDefault" type="checkbox"> Default address</label>
+                    <button class="button primary full" type="submit">Save Address</button>
+                </form>
+                <section class="account-card account-panel">
+                    <h2>Saved addresses</h2>
+                    <div class="account-list" id="profileAddresses"></div>
+                </section>
+            </div>
+            <p class="form-note" id="profileMessage"></p>
+        </div>
+    </main>
+    <script src="api-client.js"></script>
+</body>
+</html>
